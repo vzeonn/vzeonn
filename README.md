@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Angel Khusniiarov 👋
 
-<!--
-**vzeonn/vzeonn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+I'm a developer and 3D designer who enjoys turning ideas into real projects. I like exploring new technologies, solving problems, and continuously improving my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I Build
+
+* 🤖 AI applications
+* 🌐 Websites
+* 🎮 Games
+* 🎨 3D models and assets
+
+## 🛠️ Skills
+
+* 🐍 **Python** — Junior
+* 🎮 **Unity** — Junior
+* 🎨 **Blender** — 3D Designer
+
+## 🌱 Currently Learning
+
+* Advanced Python development
+* AI and machine learning
+* Unity game development
+* Full-stack web development
+* 3D modeling and animation with Blender
+
+## 🎯 Goals
+
+My goal is to create innovative AI tools, engaging games, modern websites, and high-quality 3D content while continuously expanding my technical knowledge.
+
+---
+
+**Thanks for visiting my profile!** Feel free to explore my repositories and see what I'm working on.
+****
